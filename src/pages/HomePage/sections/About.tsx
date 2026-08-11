@@ -105,21 +105,7 @@ export default function AboutSection(): React.JSX.Element {
             </div>
           </ScrollReveal>
 
-          {/* Stat Banner */}
-          <ScrollReveal variant="slide-up" delay={0.1}>
-            <div className="p-6 card rounded-theme shadow-lg grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
-              {stats.map((stat) => (
-                <div key={stat.label} className="flex flex-col items-center justify-center gap-1">
-                  <span className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-foreground tracking-tight">
-                    {stat.value}
-                  </span>
-                  <span className="text-sm sm:text-base font-medium text-accent">
-                    {stat.label}
-                  </span>
-                </div>
-              ))}
-            </div>
-          </ScrollReveal>
+
         </div>
       </section>
     </div>
