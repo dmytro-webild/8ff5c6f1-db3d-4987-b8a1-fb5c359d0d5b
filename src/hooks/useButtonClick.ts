@@ -35,7 +35,7 @@ export const useButtonClick = (href?: string, onClick?: () => void) => {
           "noopener,noreferrer"
         );
       } else if (isEmailOrPhone) {
-        // Let browser handle mailto:/tel: naturally
+        if (href) window.location.href = href;
         onClick?.();
         return;
       } else if (href.startsWith("/")) {
