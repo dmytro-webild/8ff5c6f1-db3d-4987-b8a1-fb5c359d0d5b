@@ -14,19 +14,18 @@ import ContactSection from './HomePage/sections/Contact';
 
 export default function HomePage(): React.JSX.Element {
   return (
-<>
-  <HeroSection />
+    <>
+      <AboutSection />
 
-  <AboutSection />
+      <HeroSection />
 
-  <ServicesSection />
+      <ServicesSection />
 
-  <WhyUsSection />
+      <WhyUsSection />
 
+      <FaqSection />
 
-  <FaqSection />
-
-  <ContactSection />
+      <ContactSection />
     </>
   );
 }
