@@ -27,101 +27,20 @@ export default function AboutSection(): React.JSX.Element {
   ];
 
   return (
-    <div data-webild-section="About">
-      <section id="about" aria-label="About Us" className="relative bg-background overflow-hidden">
-        <div className="flex flex-col mx-auto w-content-width">
-          {/* Header Block */}
-          <div className="flex flex-col items-center gap-4 text-center">
-            <div className="px-5 py-2 mb-2 text-base md:text-lg card rounded-full w-fit border border-accent/30 font-medium flex items-center gap-2">
-              <Sparkles className="size-5 text-primary-cta" />
-              <span>About ER Landscaping</span>
-            </div>
-
-            <TextAnimation
-              text="Crafting Breathtaking Outdoor Living Spaces"
-              variant="slide-up"
-              gradientText={true}
-              tag="h2"
-              className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-center text-balance"
-            />
-
-            <TextAnimation
-              text="At ER Landscaping, we blend architectural precision with natural beauty to design and build luxury outdoor sanctuaries that elevate your property and lifestyle."
-              variant="slide-up"
-              gradientText={false}
-              tag="p"
-              className="text-base sm:text-lg text-center text-balance text-accent mt-2 max-w-content-width"
-            />
-
-            <div className="flex flex-wrap justify-center gap-4 mt-4 md:mt-6">
-              <Button
-                text="Explore Our Services"
-                href="#services"
-                variant="primary"
-              />
-              <Button
-                text="Get Free Quote"
-                href="#contact"
-                variant="secondary"
-              />
-            </div>
-          </div>
-
-          {/* Split Content Block */}
-          <ScrollReveal variant="slide-up">
-            <div className="flex flex-col lg:flex-row lg:items-stretch gap-8">
-              {/* Left Column: Feature Cards */}
-              <div className="flex flex-col justify-between gap-6 p-6 w-full lg:w-5/12 card rounded shadow-lg">
-                {features.map((item, index) => {
-                  const Icon = item.icon;
-                  return (
-                    <div key={item.title} className="flex flex-col gap-2">
-                      <div className="flex items-center gap-3">
-                        <div className="flex items-center justify-center shrink-0 size-12 primary-button rounded shadow-md">
-                          <Icon className="size-6 text-primary-cta-text" strokeWidth={1.75} />
-                        </div>
-                        <h3 className="text-xl font-bold text-foreground">
-                          {item.title}
-                        </h3>
-                      </div>
-                      <p className="text-base text-accent leading-relaxed mt-1">
-                        {item.description}
-                      </p>
-                      {index < features.length - 1 && (
-                        <div className="mt-4 border-b border-accent/20" />
-                      )}
-                    </div>
-                  );
-                })}
-              </div>
-
-              {/* Right Column: Media Container */}
-              <div className="w-full lg:w-7/12 h-[350px] sm:h-[420px] lg:h-[480px] card rounded overflow-hidden shadow-lg relative">
-                <ImageOrVideo
-                  imageSrc="https://storage.googleapis.com/webild/users/user_3Dqy1UicZXpNU9n7wgfbn0bw4j0/uploaded-1786475461497-3sykpzju.jpg?_wi=1"
-                  className="absolute inset-0 w-full h-full object-cover rounded"
-                />
-              </div>
-            </div>
-          </ScrollReveal>
-
-          {/* Stats Bar */}
-          <ScrollReveal variant="slide-up">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 p-6 md:p-8 card rounded shadow-lg border border-accent/20">
-              {stats.map((stat) => (
-                <div key={stat.label} className="flex flex-col items-center text-center gap-1">
-                  <span className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-primary-cta tracking-tight">
-                    {stat.value}
-                  </span>
-                  <span className="text-sm sm:text-base font-semibold text-foreground">
-                    {stat.label}
-                  </span>
-                </div>
-              ))}
-            </div>
-          </ScrollReveal>
-        </div>
-      </section>
+    <div data-webild-section="about" id="about">
+  <section aria-label="About Us" className="relative py-16 md:py-24 bg-background">
+    <div className="w-content-width mx-auto flex flex-col items-center text-center gap-6">
+      <div className="px-5 py-2 text-sm md:text-base card rounded-full w-fit border border-accent/30 font-medium">
+        <span>About Us</span>
+      </div>
+      <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-foreground">
+        About Us
+      </h2>
+      <p className="text-lg sm:text-xl text-accent max-w-3xl leading-relaxed">
+        ER_landscaping.Co is a locally owned lawn care and landscaping company dedicated to giving homes and businesses yards they’re proud of. We show up on time, treat your property like our own, and back every job with a satisfaction guarantee. Whether it’s a weekly mow or a full landscape redesign, we bring the same care and attention to detail every time.
+      </p>
     </div>
+  </section>
+</div>
   );
 }
