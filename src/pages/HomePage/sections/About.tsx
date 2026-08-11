@@ -47,7 +47,7 @@ export default function AboutSection(): React.JSX.Element {
               variant="slide-up"
               gradientText={true}
               tag="h2"
-              className="md:max-w-9/10 text-6xl sm:text-7xl md:text-8xl lg:text-9xl leading-[1.05] font-extrabold tracking-tight text-center text-balance"
+              className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-center text-balance"
             />
 
             <TextAnimation
@@ -55,7 +55,7 @@ export default function AboutSection(): React.JSX.Element {
               variant="slide-up"
               gradientText={false}
               tag="p"
-              className="md:max-w-8/10 text-xl sm:text-2xl md:text-3xl lg:text-4xl leading-relaxed text-center text-balance text-accent mt-2"
+              className="text-base sm:text-lg text-center text-balance text-accent mt-2 max-w-2xl"
             />
 
             <div className="flex flex-wrap justify-center gap-4 mt-4 md:mt-6">
@@ -63,13 +63,11 @@ export default function AboutSection(): React.JSX.Element {
                 text="Explore Our Services"
                 href="#services"
                 variant="primary"
-                className="px-8 py-4 text-xl md:text-2xl font-semibold"
               />
               <Button
                 text="Get Free Quote"
                 href="#contact"
                 variant="secondary"
-                className="px-8 py-4 text-xl md:text-2xl font-semibold"
               />
             </div>
           </div>
@@ -78,24 +76,24 @@ export default function AboutSection(): React.JSX.Element {
           <ScrollReveal variant="slide-up">
             <div className="flex flex-col lg:flex-row lg:items-stretch gap-8">
               {/* Left Column: Feature Cards */}
-              <div className="flex flex-col justify-between gap-8 p-8 w-full lg:w-5/12 card rounded-theme shadow-xl">
+              <div className="flex flex-col justify-between gap-6 p-6 w-full lg:w-5/12 card rounded-theme shadow-lg">
                 {features.map((item, index) => {
                   const Icon = item.icon;
                   return (
-                    <div key={item.title} className="flex flex-col gap-3">
-                      <div className="flex items-center gap-4">
-                        <div className="flex items-center justify-center shrink-0 size-14 md:size-18 primary-button rounded-theme shadow-md">
-                          <Icon className="size-7 md:size-9 text-primary-cta-text" strokeWidth={1.75} />
+                    <div key={item.title} className="flex flex-col gap-2">
+                      <div className="flex items-center gap-3">
+                        <div className="flex items-center justify-center shrink-0 size-12 primary-button rounded-theme shadow-md">
+                          <Icon className="size-6 text-primary-cta-text" strokeWidth={1.75} />
                         </div>
-                        <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-foreground">
+                        <h3 className="text-xl font-bold text-foreground">
                           {item.title}
                         </h3>
                       </div>
-                      <p className="text-lg md:text-xl lg:text-2xl text-accent leading-relaxed mt-1">
+                      <p className="text-base text-accent leading-relaxed mt-1">
                         {item.description}
                       </p>
                       {index < features.length - 1 && (
-                        <div className="mt-6 border-b border-accent/20" />
+                        <div className="mt-4 border-b border-accent/20" />
                       )}
                     </div>
                   );
@@ -103,9 +101,9 @@ export default function AboutSection(): React.JSX.Element {
               </div>
 
               {/* Right Column: Media Container */}
-              <div className="w-full lg:w-7/12 h-[500px] sm:h-[620px] md:h-[720px] lg:h-[850px] card rounded-theme overflow-hidden shadow-2xl relative">
+              <div className="w-full lg:w-7/12 h-[350px] sm:h-[420px] lg:h-[480px] card rounded-theme overflow-hidden shadow-lg relative">
                 <ImageOrVideo
-                  imageSrc=""
+                  imageSrc="https://storage.googleapis.com/webild/users/user_3Dqy1UicZXpNU9n7wgfbn0bw4j0/uploaded-1786475461497-3sykpzju.jpg"
                   className="absolute inset-0 w-full h-full object-cover rounded-theme"
                 />
               </div>
@@ -114,13 +112,13 @@ export default function AboutSection(): React.JSX.Element {
 
           {/* Stat Banner */}
           <ScrollReveal variant="slide-up" delay={0.1}>
-            <div className="p-8 card rounded-theme shadow-xl grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+            <div className="p-6 card rounded-theme shadow-lg grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
               {stats.map((stat) => (
-                <div key={stat.label} className="flex flex-col items-center justify-center gap-2">
-                  <span className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-extrabold text-foreground tracking-tight">
+                <div key={stat.label} className="flex flex-col items-center justify-center gap-1">
+                  <span className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-foreground tracking-tight">
                     {stat.value}
                   </span>
-                  <span className="text-base sm:text-lg md:text-xl lg:text-2xl font-medium text-accent">
+                  <span className="text-sm sm:text-base font-medium text-accent">
                     {stat.label}
                   </span>
                 </div>
