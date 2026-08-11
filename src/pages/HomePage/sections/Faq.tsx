@@ -23,7 +23,7 @@ const categories = [
       },
       {
         question: "What areas do you serve?",
-        answer: "We currently serve the Annapolis and surrounding areas."
+        answer: "We serve the Annapolis area."
       }
     ]
   },
