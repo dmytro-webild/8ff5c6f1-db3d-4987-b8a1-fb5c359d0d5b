@@ -10,9 +10,9 @@ export default function WhyUsSection(): React.JSX.Element {
     <div id="why-us" data-section="why-us">
         <SectionErrorBoundary name="why-us">
               <MetricsSimpleCards
-          tag="Why Choose Us"
-          title="Experience & Commitment"
-          description="Join countless happy Annapolis homeowners who trust us with their yard maintenance."
+          tag="About Us"
+          title="About ER_landscaping.Co"
+          description="ER_landscaping.Co is a locally owned lawn care and landscaping company dedicated to giving homes and businesses yards they’re proud of. We show up on time, treat your property like our own, and back every job with a satisfaction guarantee. Whether it’s a weekly mow or a full landscape redesign, we bring the same care and attention to detail every time."
           metrics={[
             {
               value: "100%",
