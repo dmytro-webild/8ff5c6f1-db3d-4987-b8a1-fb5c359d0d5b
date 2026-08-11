@@ -10,7 +10,7 @@ import { useButtonClick } from "@/hooks/useButtonClick";
 
 const items = [
   {
-    title: "Lawn Mowing & Edging",
+    title: "Lawn Mowing, Edging & Weed Control",
     tags: [
       "Maintenance",
       "Lawn Care"
