@@ -13,8 +13,8 @@ export default function ContactSection(): React.JSX.Element {
           tag="Contact Us"
           text="Ready for a beautiful lawn? Let’s get you scheduled."
           primaryButton={{
-            text: "Contact Us Today",
-            href: "tel:555-555-5555",
+            text: "Call 443-716-6718",
+            href: "tel:443-716-6718",
           }}
           secondaryButton={{
             text: "Email for Quote",
