@@ -15,7 +15,7 @@ const items = [
       "Maintenance",
       "Lawn Care"
     ],
-    imageSrc: "http://img.b2bpic.net/free-photo/green-plant-growing-wall_1353-40.jpg"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3Dqy1UicZXpNU9n7wgfbn0bw4j0/uploaded-1786476907932-cilbhbhr.jpg"
   },
   {
     title: "Trimming & Pruning",
@@ -23,7 +23,7 @@ const items = [
       "Hedges",
       "Shrubs"
     ],
-    imageSrc: "http://img.b2bpic.net/free-photo/man-trimming-bough-brush-guy-works-backyard_1157-41446.jpg"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3Dqy1UicZXpNU9n7wgfbn0bw4j0/uploaded-1786476391012-nika3tdt.jpg"
   },
   {
     title: "Seasonal Cleanup",
@@ -32,7 +32,7 @@ const items = [
       "Leaves",
       "Debris"
     ],
-    imageSrc: "http://img.b2bpic.net/free-photo/woman-growing-plants_23-2148918495.jpg"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3Dqy1UicZXpNU9n7wgfbn0bw4j0/uploaded-1786476379095-l8vkrztq.jpg"
   }
 ];
 
