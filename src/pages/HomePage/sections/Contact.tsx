@@ -18,7 +18,7 @@ export default function ContactSection(): React.JSX.Element {
           }}
           secondaryButton={{
             text: "Email for Quote",
-            href: "mailto:info@erlandscaping.com",
+            href: "mailto:rostrowski1@icloud.com",
           }}
           textAnimation="slide-up"
         />
