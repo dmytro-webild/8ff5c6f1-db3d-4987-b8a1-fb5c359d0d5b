@@ -20,7 +20,7 @@ export default function HeroSection(): React.JSX.Element {
             text: "View Our Services",
             href: "#services",
           }}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3Dqy1UicZXpNU9n7wgfbn0bw4j0/uploaded-1786475461497-3sykpzju.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3Dqy1UicZXpNU9n7wgfbn0bw4j0/uploaded-1786475461497-3sykpzju.jpg?_wi=2"
           textAnimation="slide-up"
         />
         </SectionErrorBoundary>

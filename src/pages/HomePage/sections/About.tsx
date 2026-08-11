@@ -103,7 +103,7 @@ export default function AboutSection(): React.JSX.Element {
               {/* Right Column: Media Container */}
               <div className="w-full lg:w-7/12 h-[350px] sm:h-[420px] lg:h-[480px] card rounded-theme overflow-hidden shadow-lg relative">
                 <ImageOrVideo
-                  imageSrc="https://storage.googleapis.com/webild/users/user_3Dqy1UicZXpNU9n7wgfbn0bw4j0/uploaded-1786475461497-3sykpzju.jpg"
+                  imageSrc="https://storage.googleapis.com/webild/users/user_3Dqy1UicZXpNU9n7wgfbn0bw4j0/uploaded-1786475461497-3sykpzju.jpg?_wi=1"
                   className="absolute inset-0 w-full h-full object-cover rounded-theme"
                 />
               </div>
