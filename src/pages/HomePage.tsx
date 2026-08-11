@@ -24,7 +24,7 @@ export default function HomePage() {
         text: "View Our Services",
         href: "#services",
       }}
-      imageSrc="http://img.b2bpic.net/free-photo/man-cutting-grass-with-lawn-mover-back-yard_1303-22793.jpg"
+      imageSrc="https://storage.googleapis.com/webild/users/user_3Dqy1UicZXpNU9n7wgfbn0bw4j0/uploaded-1786475461497-3sykpzju.jpg"
       textAnimation="slide-up"
     />
     </SectionErrorBoundary>
