@@ -50,7 +50,7 @@ export default function AboutSection(): React.JSX.Element {
               variant="slide-up"
               gradientText={false}
               tag="p"
-              className="text-base sm:text-lg text-center text-balance text-accent mt-2 max-w-2xl"
+              className="text-base sm:text-lg text-center text-balance text-accent mt-2 max-w-content-width"
             />
 
             <div className="flex flex-wrap justify-center gap-4 mt-4 md:mt-6">
@@ -71,13 +71,13 @@ export default function AboutSection(): React.JSX.Element {
           <ScrollReveal variant="slide-up">
             <div className="flex flex-col lg:flex-row lg:items-stretch gap-8">
               {/* Left Column: Feature Cards */}
-              <div className="flex flex-col justify-between gap-6 p-6 w-full lg:w-5/12 card rounded-theme shadow-lg">
+              <div className="flex flex-col justify-between gap-6 p-6 w-full lg:w-5/12 card rounded shadow-lg">
                 {features.map((item, index) => {
                   const Icon = item.icon;
                   return (
                     <div key={item.title} className="flex flex-col gap-2">
                       <div className="flex items-center gap-3">
-                        <div className="flex items-center justify-center shrink-0 size-12 primary-button rounded-theme shadow-md">
+                        <div className="flex items-center justify-center shrink-0 size-12 primary-button rounded shadow-md">
                           <Icon className="size-6 text-primary-cta-text" strokeWidth={1.75} />
                         </div>
                         <h3 className="text-xl font-bold text-foreground">
@@ -96,24 +96,24 @@ export default function AboutSection(): React.JSX.Element {
               </div>
 
               {/* Right Column: Media Container */}
-              <div className="w-full lg:w-7/12 h-[350px] sm:h-[420px] lg:h-[480px] card rounded-theme overflow-hidden shadow-lg relative">
+              <div className="w-full lg:w-7/12 h-[350px] sm:h-[420px] lg:h-[480px] card rounded overflow-hidden shadow-lg relative">
                 <ImageOrVideo
                   imageSrc="https://storage.googleapis.com/webild/users/user_3Dqy1UicZXpNU9n7wgfbn0bw4j0/uploaded-1786475461497-3sykpzju.jpg?_wi=1"
-                  className="absolute inset-0 w-full h-full object-cover rounded-theme"
+                  className="absolute inset-0 w-full h-full object-cover rounded"
                 />
               </div>
             </div>
           </ScrollReveal>
 
-          {/* Stat Banner */}
-          <ScrollReveal variant="slide-up" delay={0.1}>
-            <div className="p-6 card rounded-theme shadow-lg grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+          {/* Stats Bar */}
+          <ScrollReveal variant="slide-up">
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 p-6 md:p-8 card rounded shadow-lg border border-accent/20">
               {stats.map((stat) => (
-                <div key={stat.label} className="flex flex-col items-center justify-center gap-1">
-                  <span className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-foreground tracking-tight">
+                <div key={stat.label} className="flex flex-col items-center text-center gap-1">
+                  <span className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-primary-cta tracking-tight">
                     {stat.value}
                   </span>
-                  <span className="text-sm sm:text-base font-medium text-accent">
+                  <span className="text-sm sm:text-base font-semibold text-foreground">
                     {stat.label}
                   </span>
                 </div>
