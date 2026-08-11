@@ -1,5 +1,5 @@
 import React from 'react';
-import { Award, Leaf, ShieldCheck, Sparkles } from 'lucide-react';
+import { Award, Leaf, Sparkles } from 'lucide-react';
 import Button from '@/components/ui/Button';
 import TextAnimation from '@/components/ui/TextAnimation';
 import ImageOrVideo from '@/components/ui/ImageOrVideo';
@@ -11,11 +11,6 @@ export default function AboutSection(): React.JSX.Element {
       icon: Award,
       title: "15+ Years of Excellence",
       description: "Delivering award-winning landscape design, custom hardscaping, and premier outdoor living transformations."
-    },
-    {
-      icon: ShieldCheck,
-      title: "Licensed & Certified Crew",
-      description: "Our master craftsmen and horticulturists guarantee structural integrity, safety, and meticulous detail."
     },
     {
       icon: Leaf,
