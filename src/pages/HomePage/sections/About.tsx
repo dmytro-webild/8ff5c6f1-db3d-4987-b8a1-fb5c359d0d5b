@@ -31,7 +31,7 @@ export default function AboutSection(): React.JSX.Element {
               description: "We treat every property with the same care as our own.",
             },
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/professional-gardener-trimming-hedge-yard_342744-537.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3Dqy1UicZXpNU9n7wgfbn0bw4j0/uploaded-1786476324073-nsv32wok.jpg"
           textAnimation="fade-blur"
         />
         </SectionErrorBoundary>
